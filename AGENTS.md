@@ -8,13 +8,13 @@
 - 에이전트 작업 절차는 `docs/agents/`
 - 도메인 어휘는 `CONTEXT.md` — **탐색 전에 읽는다**
 
-기술 스택: **Kirby CMS 5** (Plainkit 기반), PHP.
+기술 스택: **Kirby CMS 6** (Plainkit 기반), PHP.
 
 ## 구조
 
 ### 디렉터리
 
-- **kirby/**: Kirby CMS 코어 (v5.6.2)
+- **kirby/**: Kirby CMS 코어 (v6.0.0)
 - **site/**: 이 프로젝트의 파일
   - `templates/`: 페이지 종류마다 하나씩 있는 PHP 템플릿
   - `blueprints/`: 콘텐츠 필드와 패널 UI를 정의하는 YAML
@@ -103,7 +103,7 @@ composer update      # 의존성 갱신
 php scripts/build-static.php   # dist/ 에 정적 빌드 — 운영에 나가는 것과 같은 결과물
 ```
 
-PHP 요구 버전: `~8.2 || ~8.3 || ~8.4 || ~8.5`
+PHP 요구 버전: `~8.3 || ~8.4 || ~8.5 || ~8.6`
 개발 의존성: `laravel/pint` (PHP 포매터)
 
 관리 화면은 `/panel` — 페이지, 초안, 업로드를 다룬다.
