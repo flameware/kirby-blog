@@ -1,0 +1,172 @@
+Title: Text-to-cad와 Formula 딸깍
+
+----
+
+Blocks:
+
+[
+    {
+        "content": {
+            "text": "## 알고리즘이 보우하사\n2~3주 정도 된 것 같다. 인터넷을 그리고 유튜브를 살펴보다가 \"Text to CAD\"라는 플러그인을 소개하는 영상을 우연히 보았다. 사용 방법은 LLM에 연결해서 사용하는 거니까, 당연히 굉장히 심플해 보여서 테스트를 해보았다."
+        },
+        "id": "99d1468c-fd30-4ad6-adfb-d229eb7560f5",
+        "isHidden": false,
+        "type": "markdown"
+    },
+    {
+        "content": {
+            "location": "web",
+            "url": "https://youtu.be/ajzFkkiyLMM?si=RP4DWB55tiJFtCoK",
+            "video": [],
+            "poster": [],
+            "caption": "Text to CAD 발표영상",
+            "autoplay": "false",
+            "muted": "true",
+            "loop": "false",
+            "controls": "true",
+            "preload": "auto"
+        },
+        "id": "63fbb134-8d9b-4128-a28e-2360a79d53e4",
+        "isHidden": false,
+        "type": "video"
+    },
+    {
+        "content": {
+            "text": "## 스텝 스툴\n집에서 사용하던 스텝스툴을 본가에서 어머니가 필요하다고 하셔서 가져가게 된 상황이라서, 이거를 대체하는 스텝스툴이 필요해졌는데, 일단 만드는 것도 고민을 해보기로 했다. 와이프는 펄쩍 뛰긴 했는데, 만든다는 거, 진짜로 만든다는 것도 아니고 검토만 해본다는 거니까. \n그리고 시켰다. 누구한테? 클로드한테. 그러고 봤더니, 짜잔."
+        },
+        "id": "a1d93756-e79e-4fb2-9440-9b114143f192",
+        "isHidden": false,
+        "type": "markdown"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://gi9wn95bsynjcuix"
+            ],
+            "src": "",
+            "alt": "스텝스툴 작업 이미지",
+            "caption": "요구사항만 던지고 스텝스툴 만드는 과정",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "9703c784-4f3d-42b0-a704-799c3bb342dc",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "text": "## 그리고 더 진행해보니\n사실 디자인이 마음에 드는 건 아니고, 저기서 내가 놀랐던 거는 일반적으로 산업디자인을 전공한 사람들도 잘하기 어려운 하중 분석도 굉장히 간단하게 할 수 있다는 거였다. 실제로 저때 모델이랑 주고받은 내용 중에 꽤 많은 부분이 “이렇게 하면 힘을 어디가 더 받고, 저렇게 하면 어디가 힘을 더 받게 돼서, 이 구조는 위험하다” 뭐 이런 내용이었다. 한두 세 번 왔다 갔다 하다가 대충 떠오른, 그리고 지금 사용하고 있던 스텝스툴의 지오메트리에 맞춰서 아주 간단하게 만들어 봤다. \n사실 이거를 실제로 만들어 볼까 하고 인터넷 목공소 같은 곳에다가 견적을 내는 것도 시켜봤는데, 결론적으로는 만들진 않기로 했다. 왜냐하면 똑같은 기능을 하는 게 이케아에서 사면 2만 9천 원인데, 저걸 만약에 하게 되면 재료값에 기본 가공비가 7만 원이 든다. 아, 이런 것도 할 수 있구나 정도의 의의를 뒀다."
+        },
+        "id": "3b79a0c0-e32c-47cf-91dd-5353f984712f",
+        "isHidden": false,
+        "type": "markdown"
+    },
+    {
+        "content": {
+            "images": [
+                "file://6s28hvle30i69j6z",
+                "file://zcvvfqgka6drlxsp",
+                "file://jxcohiuy8fdja050"
+            ],
+            "caption": "그리고 짜잔. 출력한 모델들",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "be1600b4-a244-4338-9fe9-786c9d2f2884",
+        "isHidden": false,
+        "type": "gallery"
+    },
+    {
+        "content": {
+            "text": "## Phase 2 - 포뮬러 딸깍\n요새 LLM이랑 같이 일을 하면서 굉장히 놀라움을 느끼는 포인트 중에 하나가, 긴 텍스트를 넣었을 때 그 안에서 요건을 찾아내가지고 실제로 구현까지 이어가는 그 능력인데, 왠지 하나의 영상이 떠올랐다. Formular One의 규정집을 바탕으로, 실제로 그러면 이 규정에 따르면 어떤 형상이 되어야 하는지 역산해서 모델링해 나가는 영상이다. 작년에 지나가다가 봤던 영상인데, 이게 갑자기 떠올랐다. 이것과 같은 방식으로 일을 시킬 수 있지 않을까?"
+        },
+        "id": "7f9a8851-4572-4aba-9ee6-4a7206413d01",
+        "isHidden": false,
+        "type": "markdown"
+    },
+    {
+        "content": {
+            "location": "web",
+            "url": "https://youtu.be/6p6GlxJW0UQ?si=I0WQB8N3j8KtCWQI",
+            "video": [],
+            "poster": [],
+            "caption": "규정집부터 모델까지",
+            "autoplay": "false",
+            "muted": "true",
+            "loop": "false",
+            "controls": "true",
+            "preload": "auto"
+        },
+        "id": "bbf3c01f-7252-4892-99f1-a44dc04e8c7f",
+        "isHidden": false,
+        "type": "video"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://xb29zxpbo327rhcb"
+            ],
+            "src": "",
+            "alt": "작업을 시키는 모습",
+            "caption": "그래서 실제로 했습니다.",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "54657afb-25f8-4d7d-aedf-6b45350b0d30",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "text": "## Why Not?\n규정집은 인터넷에 공개되어 있으니까 그 링크를 주고, 저 바로 위에 있는 영상도 줘가지고 같은 방식으로 모델링을 해보라고 했더니, 뚝딱하고 러프하지만 모델이 나왔다. 기대했던 것 보다도 더 그럴듯하다. \n\n여기서 끝은 아니고, 당연하겠지만 이제 디테일을 채워나가는 작업이 필요하다. 실제로 내부에 들어가는 컴포넌트들도 넣고, 서스펜션이나 이런 것들의 지오메트리를 실제 규정에 맞게 만들어서 넣는다. 규정집에서 정의하는 제한/boundary 안에 형상이 들어있는지 체크도 가능하고, 그래서 생각했던 것보다 굉장히 디테일하고 실제와 가까운 형태로 모델링을 만들어나가는 걸 볼 수 있었다."
+        },
+        "id": "ab3cc6de-5eed-41c3-b8bf-6db0b50de46e",
+        "isHidden": false,
+        "type": "markdown"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://ksx9lm4i3wp99rhr"
+            ],
+            "src": "",
+            "alt": "",
+            "caption": "그리고는 깎고 또 깎고...",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "d9e2c85f-e646-45b3-a58f-aac957731f21",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "text": "## 한계\n위에 보여지는 정도가 이 Text-to-cad라는 플러그인으로 클로드 상에서 할 수 있는 최대선인 것 같고, 블렌더에 저걸 바탕으로 더 진행을 하자고 했더니, 바로 더 형상 자체는 예쁘게 뽑아내는 걸 볼 수 있었다.\n\n다만 이렇게 바꾼 형상이 shape 규정이 맞는지는 또 다시 왔다 갔다 하면서 체크를 해야 되는 상황인 거고, 아무튼 굉장히 놀랐던 거는 규정집 문서 하나만으로 여기까지 올 수 있었다는 거, 세상이 정말 많이 바뀌었다는 거."
+        },
+        "id": "5a9a8322-7a9d-48cc-b151-1d0f7c98c59a",
+        "isHidden": false,
+        "type": "markdown"
+    }
+]
+
+----
+
+Date: 2026-12-04
+
+----
+
+Tags: formula 1, text to cad, cad, claude
+
+----
+
+Description: Text to CAD 플러그인으로 Claude에게 스텝스툴을 설계시켜 하중 분석까지 받아 본 뒤, F1 규정집 링크 하나로 머신 형상을 역산해 모델링하게 했다. 러프하지만 기대보다 그럴듯한 모델이 나왔고, 규정 범위 안에 드는지 확인하며 디테일을 채워 갔다.
+
+----
+
+Uuid: gf3enjww5kzhv1vu
