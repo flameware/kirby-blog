@@ -1,0 +1,5 @@
+Uuid: fkyrzgsced10jpgp
+
+----
+
+Template: blocks/image
