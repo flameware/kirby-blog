@@ -1,0 +1,5 @@
+Uuid: budaolm75i84p8jn
+
+----
+
+Template: blocks/image

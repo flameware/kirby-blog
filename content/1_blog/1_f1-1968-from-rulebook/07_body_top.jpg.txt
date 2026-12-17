@@ -1,0 +1,5 @@
+Uuid: mxx1o1ot23hyo5ed
+
+----
+
+Template: blocks/image

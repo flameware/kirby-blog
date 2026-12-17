@@ -1,0 +1,5 @@
+Uuid: b5sg9micr9nrmq29
+
+----
+
+Template: blocks/image

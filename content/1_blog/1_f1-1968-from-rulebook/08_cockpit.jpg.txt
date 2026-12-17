@@ -1,0 +1,5 @@
+Uuid: bixbnrgvtyx4ajo3
+
+----
+
+Template: blocks/image

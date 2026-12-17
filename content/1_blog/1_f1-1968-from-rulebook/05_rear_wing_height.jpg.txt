@@ -1,0 +1,5 @@
+Uuid: jm5p8twyw9ph3dm1
+
+----
+
+Template: blocks/image

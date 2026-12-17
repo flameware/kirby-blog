@@ -1,0 +1,5 @@
+Uuid: d4honylczimnzu7a
+
+----
+
+Template: blocks/image

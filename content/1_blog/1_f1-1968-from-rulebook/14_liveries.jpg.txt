@@ -1,0 +1,5 @@
+Uuid: hzpd8os5baby4d1o
+
+----
+
+Template: blocks/image

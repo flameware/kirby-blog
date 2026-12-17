@@ -1,0 +1,430 @@
+Title:
+
+1968년 F1 규정집 한 권으로 레이스카 만들기
+
+----
+
+Blocks:
+
+[
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://0mnk60e2e1uxjwdo"
+            ],
+            "src": "",
+            "alt": "완성된 Corsa Amodei 77",
+            "caption": "가상의 팀 Corsa Amodei(...)의 77번 차. Claude에서 모델링하고 Blender에서 렌더.",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "bda02ffa-bf17-4979-bc9c-4ed50bbbdf6e",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "text": "FIA의 1968년 규정집 PDF를 Claude Code에 건네면서 이렇게 부탁했다.\n\n> 이 내용에서 formula 1 차량에 대한 규정만 확인해서 거기에 맞게 기본적인 치수 모델링을 진행해주면 좋겠어. 그 이후 디테일을 추가해가자.\n\n틈나는 대로 사흘에 걸쳐 작업했고, 위 그림이 그 결과다. 나는 방향을 정하고 어색한 곳을 짚었고, 코드는 Claude가 썼다. 모델은 손으로 그린 것이 아니라 전부 파이썬 코드다. [text-to-cad](https://github.com/earthtojake/text-to-cad)와 build123d로 형상을 만들고, 재질과 렌더는 Blender에서 했다.\n\n## 규정집에는 차의 모양이 없다\n\n가장 먼저 알게 된 것은 1968년 F1 규정이 정하지 않은 것이 아주 많다는 점이다. 축거, 윤거, 길이, 높이, 바퀴 크기에 한계가 없다. 날개를 직접 다루는 조항도 없다.\n\n대신 이런 것들이 있다.\n\n| 조항 | 내용 |\n| --- | --- |\n| 293 | 자연흡기 3,000cc 또는 과급 1,500cc 이하, 최소 무게 500 kg |\n| 296 h | 롤바는 헬멧보다 3 cm 이상 높고 어깨보다 넓을 것 |\n| 296 i | 차체는 바퀴 안쪽 면보다 밖으로 나오지 않을 것 |\n| 296 m | 배기구는 지면에서 30~60 cm 높이 |\n\n그래서 치수를 두 가지로 나눠 적었다. 규정에서 온 값에는 조항 번호를, 우리가 정한 값에는 \"가정\"이라는 표시를 붙였다. 둘을 섞으면 나중에 무엇이 규정이고 무엇이 취향인지 알 수 없다.\n\n시작한 지 7분 만에 부품 29개짜리 첫 모델이 나왔다."
+        },
+        "id": "44f8c34f-0f77-49db-a610-e44828f22b54",
+        "isHidden": false,
+        "type": "markdown"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://urhjuq0aoyz20orv"
+            ],
+            "src": "",
+            "alt": "첫 모델",
+            "caption": "첫 모델. 노란 사람은 롤바와 조종석을 재기 위한 기준이다.",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "8a3e433a-f986-40f0-ba96-6fdb235108ad",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://zv0dk7o7ljfhefh2"
+            ],
+            "src": "",
+            "alt": "형태가 바뀌어 온 과정",
+            "caption": "첫날 한 시간 남짓 만에 서스펜션, 엔진, 조종석, 날개가 들어갔다. 마지막 칸은 차체를 새로 만든 뒤다.",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "7662c88f-c8c9-4a1c-93dd-d65428db8085",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "text": "## 배기관은 진짜 배관처럼\n\n처음 막힌 곳은 배기관이었다. 자유 곡선으로 만든 관을 합치는 단계에서 계속 실패했다. 다시 만들어 달라고 하자 이번에는 직선 관이 나왔다. 원한 것은 실제 차처럼 유기적으로 굽은 배기관이었다.\n\n해결책은 실제 배관 방식에 있었다. 중심선을 직선과 원호로만 만들고, 네 관을 모으는 부분은 끼워 맞추듯 겹치게 했다."
+        },
+        "id": "3a86b4dd-07c1-405d-bee1-9b8190e1375a",
+        "isHidden": false,
+        "type": "markdown"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://d4honylczimnzu7a"
+            ],
+            "src": "",
+            "alt": "배기관",
+            "caption": "굽은 관 네 개가 하나로 모인다.",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "cc1b7daf-0c63-4eda-8659-82305fa0a9a4",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "text": "## 규정만 맞춘다고 1968년 차가 되지는 않는다\n\n첫 뒷날개는 규정에 걸리지 않았지만 너무 높아 보였다. 당시 McLaren, Ferrari, Tyrrell의 사례를 찾아보게 하고 많이 낮췄다. 날개의 앞뒤 길이도 줄이고, 앞 핀에 달려 있던 끝판은 뗐다."
+        },
+        "id": "730fa4de-dc08-4b48-beb4-63b654a8ff6b",
+        "isHidden": false,
+        "type": "markdown"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://jm5p8twyw9ph3dm1"
+            ],
+            "src": "",
+            "alt": "뒷날개 높이",
+            "caption": "비교하기 쉽게 왼쪽 그림은 좌우를 뒤집었다.",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "34440a33-2931-4bd4-98c3-8a0885d1ba1c",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "text": "가장 큰 변화는 연료탱크에서 시작됐다. 모델링된걸 기준으로 차체 안에만 연료를 넣으니 필요한 양의 절반 정도 밖에 들어가지 않았다. \n처음에는 차를 길게 늘였지만, 차체를 넓히는 편이 나아 보여서 넓히라고 했더니만... 이상한 형태가 됐다."
+        },
+        "id": "3add9e91-68e9-46b0-9cbd-4605b86c7b06",
+        "isHidden": false,
+        "type": "markdown"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://jh40ra9rhxqmxek5"
+            ],
+            "src": "",
+            "alt": "화면 위에 그린 스케치",
+            "caption": "야 진짜 이 모양은 아니지 않니?",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "1cd9f103-07e6-468b-aa37-48d370a14ed7",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "text": "모양도 모양인데, 그러고보니 공기 흡입구도 좁아 보였다. \n\"이걸로 냉각 돼?\"라고 계산을 시켜 보니 정말 부족해서, 결국엔 차체를 낮고 넓게 다시 만들어보라고 시켰다."
+        },
+        "id": "52d5b76c-3e86-482f-9c24-27e7828da285",
+        "isHidden": false,
+        "type": "markdown"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://mxx1o1ot23hyo5ed"
+            ],
+            "src": "",
+            "alt": "차체를 위에서 본 모습",
+            "caption": "저때 저렇게 생긴 차가 많았던 이유가 있었던게지.",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "d13b24aa-bab2-48a7-82e3-77670a72360d",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "text": "연료는 약 190 L로 초기값의 두 배정도로 늘었다. 형태도 좋아져서 다행.\n\n\n## 작업에서 가장 느린 부분은 모델링이 아니라 검사\n\n둘째 날 밤에는 작업이 눈에 띄게 느려졌다. 어디에 시간을 쓰는지 집계해 보게 했더니, 기다린 시간의 절반이 규정에 맞는지 검사하는 시간이었다. 더욱이 짜증났던 건 조금 고칠 때마다 차 전체를 다시 검사하고 있었다는 거.\n\n그래서 작업 방식부터 최적화할 방법을 찾게 시켰다. 아래는 그 항목들.\n- 작업 중에는 검사하지 않고, 단계가 끝날 때 바뀐 부품과 그 이웃만 잰다.\n- 차체 모양을 고를 때는 리벳과 배관을 뺀 간이 모델로 본다.\n- 엔진, 조종석, 서스펜션처럼 나눌 수 있는 일은 각각 다른 세션에 맡겨 동시에 진행한다.\n- 정한 것과 남은 일은 문서 하나에 적어 다음 세션이 이어받게 한다.\n\n느린 프로세스 몇 개를 고치자 처음부터 빌드하는 시간도 절반 정도로 줄었다.\n\n## 결국 디테일은 질문에서 나온다.\n\n셋째 날은 차를 돌려 보며 어색한 곳을 짚는 일의 반복이었다. 이 구멍은 그냥 뚫려만 있는 건가? 이 구조물은 기어박스에서 어떻게 나오지? 시트와 연료 사이에 벽은 없나?\n\n마지막 질문에서는 실제 오류가 나왔다. 연료실 일부가 벽 없이 조종석 안으로 튀어나와 있었다."
+        },
+        "id": "8a4779c9-41f3-49e4-8516-43228b3ae652",
+        "isHidden": false,
+        "type": "markdown"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://bixbnrgvtyx4ajo3"
+            ],
+            "src": "",
+            "alt": "조종석",
+            "caption": "조종석. 개구부 모양을 다시 잡고 격벽, 시트, 안쪽 판과 패드를 넣었다.",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "d662ef16-1b09-4b67-b8a2-437890094333",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://a1d5cxrq5zwccwra"
+            ],
+            "src": "",
+            "alt": "브레이크와 노즈",
+            "caption": "브레이크(전은 앞바퀴, 후는 뒷바퀴)와 노즈의 더운 공기 출구.",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "fe58b013-6ab5-4efe-bf5a-d238fd99cc5e",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://voc2h4g8xdnvfkwx"
+            ],
+            "src": "",
+            "alt": "뒷날개 속",
+            "caption": "겉에서는 보이지 않는 뒷날개의 속 구조.",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "babd3a77-78a4-446d-af85-0ac2268584e3",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://budaolm75i84p8jn"
+            ],
+            "src": "",
+            "alt": "뒤쪽",
+            "caption": "기어박스 둘레의 오일 탱크, 쿨러, 배관.",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "305f8e26-8137-4840-9903-03f0c7b5f4e1",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "text": "부품은 처음 29개에서 327개가 됐다.\n\n## 이제 다음은 렌더링\n\nCAD 작업이 끝난 모델을 Blender로 옮겼다. 이거 작업하기 전에 GPT Astra로 작업했던 파일이 있어서 그 파일에다가 모델만 얹고, 재질도 갖다가 입혔다."
+        },
+        "id": "bbf24947-9f35-4d9b-b9c9-6880f8aa9507",
+        "isHidden": false,
+        "type": "markdown"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://t661xc4sjsbwejgz"
+            ],
+            "src": "",
+            "alt": "첫 렌더",
+            "caption": "",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "71774652-6a79-42ec-bcd1-5ee46e40c51f",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "text": "그럴듯하긴 한데, 녹색차는 이미 만들었으니까 바꿔야지.\n캠 커버를 빨갛게 칠하고 엔진 블록은 무광 검정, 시트와 패드는 갈색 인조가죽으로 바꿨다. 차체 색은 세 가지를 같은 구도에서 비교했다."
+        },
+        "id": "9755e51e-b77a-49e6-8411-2d812e6e6e2f",
+        "isHidden": false,
+        "type": "markdown"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://wvjhbcxm5jrub67r"
+            ],
+            "src": "",
+            "alt": "차체 색 비교",
+            "caption": "",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "acff3fb2-90fd-43b8-8602-3ee4e2b4c167",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "text": "어두운 노면에서 잘 튀어보이고 빨간 엔진과도 잘 어울리는 아이보리를 골랐다. 그 위에 리버리 시안 세 개를 입혀 봤다."
+        },
+        "id": "3973dba8-e00b-4b75-8719-679e6512014c",
+        "isHidden": false,
+        "type": "markdown"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://hzpd8os5baby4d1o"
+            ],
+            "src": "",
+            "alt": "리버리 시안",
+            "caption": "당연하겠지만 팀 이름은 모두 지어낸 거. 이런 재미로 하는거 아니겠나.",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "2fcbf019-0e98-49ab-9878-5477e3f66cc0",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "text": "가운데 빨간 안을 골라 번호를 77로, 팀 이름을 Corsa Amodei(hahaha)로 바꿨다. 뒷날개 윗면에는 이 차를 만든 Claude의 별 모양을 넣었다.\n\n## 새것 같은 차를 달린 차로\n\n여기까지만 해도 만족스러웠지만 조금 더 사실감을 높여 보고 싶었다. \"아 좀 더 사실적으로 할 방법이 없을까\"라고만 물었다.\n아래는 그 한마디에 해 준 것들.\n\n- 배경 사진이 바닥에서 늘어지지 않게 바로잡고 아스팔트 알갱이를 깔았다.\n- 차를 9 mm 낮추고 타이어가 눌려 살짝 부풀게 했다.\n- 네 바퀴를 서로 다른 각도로 돌리고 앞바퀴를 조금 꺾었다.\n- 앞바퀴 뒤의 먼지, 노즈의 돌 자국, 배기관의 열 변색을 넣었다."
+        },
+        "id": "9272a68a-cf99-48e3-b552-2cc12c4794f6",
+        "isHidden": false,
+        "type": "markdown"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://g513xjnx6wj3e6w8"
+            ],
+            "src": "",
+            "alt": "사실감 작업 전후",
+            "caption": "",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "a8471ce9-8aa1-416c-835e-c5857186bfad",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "text": "타이어 글자가 모두 똑바로 서 있지 않은 것만으로도 훨씬 자연스러워 보인다."
+        },
+        "id": "2efa342c-5f65-4998-a94e-7e1d7a46ae61",
+        "isHidden": false,
+        "type": "markdown"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://gsoejkojpeqsqp6n"
+            ],
+            "src": "",
+            "alt": "위에서 본 완성차",
+            "caption": "",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "80664fd3-430d-4d75-975a-55cb91eff7e2",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://b5sg9micr9nrmq29"
+            ],
+            "src": "",
+            "alt": "뒷날개",
+            "caption": "",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "44ad3eb9-4b89-4b08-bdce-292c0e9dbb16",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://dak24t47txbgf7lt"
+            ],
+            "src": "",
+            "alt": "앞 서스펜션",
+            "caption": "",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "c15ac5a5-5981-48ff-a37c-98de96c09c9e",
+        "isHidden": false,
+        "type": "image"
+    },
+    {
+        "content": {
+            "text": "## 그래서 이 차는 Formula 1 차가 맞을까.\n\n아직 \"그렇다\"고 말할 수 없다. 차체 폭, 롤바 높이, 배기구 위치 같은 항목은 작업 중에 재서 통과했지만, 하지만 마지막 전체 검사는 끝내지 않고 마무리했다. 최소 무게 500 kg도 계산하지 않았고, 강도는 롤바 같은 일부만 간단히 계산하는 선에서 멈췄다. 뭐 이걸로 실제로 레이스카 만들어서 경기 나갈것도 아니고..\n\n그래도 재미있는 과정이었다. 오래된 PDF파일, 도면이나 그림도 거의 없고 텍스트만 빽빽한 문서에서 이런 모델이 나올 수 있다는게 신기하기도 하고, 즐거웠다. \n규정집은 넘지 말아야 할 선만 알려 준다. 그 안에서 연료를 어디에 넣을지, 공기를 어떻게 흘릴지 정하다 보면 차의 모양이 따라오는데, 그 과정이 재미있다.\nAI 덕분에 내가 혼자서는 도저히 할 수 없는 무언가를 할 수 있게 되었지만, 동시에 무엇이 어색한지 보고 방향을 정하는 일은 내가 하지 않으면 산으로 가는 경험도 했다.\n이쪽에 관심이 있는 분이라면 한 번은 해볼만한 작업이라고 생각한다.\n\n---\n\n*Corsa Amodei는 가상의 팀이며, 이 작업은 개인 프로젝트다. 당연히 Goodyear와 Claude의 이름과 로고는 각 회사의 상표이고, 이 작업물은 두 회사와 관련이 없다. 배경은 Poly Haven의 Zwartkops HDRI를 썼다.*"
+        },
+        "id": "0d61405d-0946-4186-9cc9-84b5cf446a15",
+        "isHidden": false,
+        "type": "markdown"
+    }
+]
+
+----
+
+Date: 2026-12-17
+
+----
+
+Tags: formula 1, text to cad, cad, claude, blender
+
+----
+
+Description:
+
+FIA 1968년 규정집을 Claude에게 건네 F1 레이스카를 코드로 만들고 Blender에서 렌더하기까지의 기록. 규정이 정하지 않은 것을 채우며 부품 29개로 시작한 모델이 327개짜리 Corsa Amodei 77이 됐다.
+
+----
+
+Uuid: 5xnligjvtosqzqcn

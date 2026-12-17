@@ -1,0 +1,5 @@
+Uuid: dak24t47txbgf7lt
+
+----
+
+Template: blocks/image
