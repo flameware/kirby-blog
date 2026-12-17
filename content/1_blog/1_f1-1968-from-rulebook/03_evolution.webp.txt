@@ -1,0 +1,5 @@
+Uuid: hj2a32a36wpdmpok
+
+----
+
+Template: blocks/image

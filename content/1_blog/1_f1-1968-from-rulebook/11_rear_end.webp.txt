@@ -1,0 +1,5 @@
+Uuid: 21pjojb79cpezexh
+
+----
+
+Template: blocks/image

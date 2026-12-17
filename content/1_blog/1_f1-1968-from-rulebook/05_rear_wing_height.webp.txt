@@ -1,0 +1,5 @@
+Uuid: mjy50tbhgn2cxdo7
+
+----
+
+Template: blocks/image

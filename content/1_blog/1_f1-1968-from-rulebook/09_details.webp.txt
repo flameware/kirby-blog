@@ -1,0 +1,5 @@
+Uuid: bol144urjf1a1ot2
+
+----
+
+Template: blocks/image

@@ -11,7 +11,7 @@ Blocks:
         "content": {
             "location": "kirby",
             "image": [
-                "file://0mnk60e2e1uxjwdo"
+                "file://i8qypxeal7yv1ftw"
             ],
             "src": "",
             "alt": "완성된 Corsa Amodei 77",
@@ -36,7 +36,7 @@ Blocks:
         "content": {
             "location": "kirby",
             "image": [
-                "file://urhjuq0aoyz20orv"
+                "file://kku1h3oq04jwr6nz"
             ],
             "src": "",
             "alt": "첫 모델",
@@ -53,7 +53,7 @@ Blocks:
         "content": {
             "location": "kirby",
             "image": [
-                "file://zv0dk7o7ljfhefh2"
+                "file://hj2a32a36wpdmpok"
             ],
             "src": "",
             "alt": "형태가 바뀌어 온 과정",
@@ -78,7 +78,7 @@ Blocks:
         "content": {
             "location": "kirby",
             "image": [
-                "file://d4honylczimnzu7a"
+                "file://a22bkotj9hvq7ucn"
             ],
             "src": "",
             "alt": "배기관",
@@ -103,7 +103,7 @@ Blocks:
         "content": {
             "location": "kirby",
             "image": [
-                "file://jm5p8twyw9ph3dm1"
+                "file://mjy50tbhgn2cxdo7"
             ],
             "src": "",
             "alt": "뒷날개 높이",
@@ -128,7 +128,7 @@ Blocks:
         "content": {
             "location": "kirby",
             "image": [
-                "file://jh40ra9rhxqmxek5"
+                "file://uouqvlmffzqmht5s"
             ],
             "src": "",
             "alt": "화면 위에 그린 스케치",
@@ -153,7 +153,7 @@ Blocks:
         "content": {
             "location": "kirby",
             "image": [
-                "file://mxx1o1ot23hyo5ed"
+                "file://tcml81or3t851y3d"
             ],
             "src": "",
             "alt": "차체를 위에서 본 모습",
@@ -178,7 +178,7 @@ Blocks:
         "content": {
             "location": "kirby",
             "image": [
-                "file://bixbnrgvtyx4ajo3"
+                "file://auq3rojfiv68h9gp"
             ],
             "src": "",
             "alt": "조종석",
@@ -195,7 +195,7 @@ Blocks:
         "content": {
             "location": "kirby",
             "image": [
-                "file://a1d5cxrq5zwccwra"
+                "file://bol144urjf1a1ot2"
             ],
             "src": "",
             "alt": "브레이크와 노즈",
@@ -212,7 +212,7 @@ Blocks:
         "content": {
             "location": "kirby",
             "image": [
-                "file://voc2h4g8xdnvfkwx"
+                "file://8an74zxeirb5l9ja"
             ],
             "src": "",
             "alt": "뒷날개 속",
@@ -229,7 +229,7 @@ Blocks:
         "content": {
             "location": "kirby",
             "image": [
-                "file://budaolm75i84p8jn"
+                "file://21pjojb79cpezexh"
             ],
             "src": "",
             "alt": "뒤쪽",
@@ -254,7 +254,7 @@ Blocks:
         "content": {
             "location": "kirby",
             "image": [
-                "file://t661xc4sjsbwejgz"
+                "file://j4br55je9mutfm27"
             ],
             "src": "",
             "alt": "첫 렌더",
@@ -279,7 +279,7 @@ Blocks:
         "content": {
             "location": "kirby",
             "image": [
-                "file://wvjhbcxm5jrub67r"
+                "file://eyzbk15styv6ao3x"
             ],
             "src": "",
             "alt": "차체 색 비교",
@@ -304,7 +304,7 @@ Blocks:
         "content": {
             "location": "kirby",
             "image": [
-                "file://hzpd8os5baby4d1o"
+                "file://6gbb1orz1fzrbbt7"
             ],
             "src": "",
             "alt": "리버리 시안",
@@ -329,7 +329,7 @@ Blocks:
         "content": {
             "location": "kirby",
             "image": [
-                "file://g513xjnx6wj3e6w8"
+                "file://9c0tksk6xmzg7qzb"
             ],
             "src": "",
             "alt": "사실감 작업 전후",
@@ -354,7 +354,7 @@ Blocks:
         "content": {
             "location": "kirby",
             "image": [
-                "file://gsoejkojpeqsqp6n"
+                "file://a9ujr98klwfh59gc"
             ],
             "src": "",
             "alt": "위에서 본 완성차",
@@ -371,7 +371,7 @@ Blocks:
         "content": {
             "location": "kirby",
             "image": [
-                "file://b5sg9micr9nrmq29"
+                "file://1tntdf9cecv6l1ub"
             ],
             "src": "",
             "alt": "뒷날개",
@@ -388,7 +388,7 @@ Blocks:
         "content": {
             "location": "kirby",
             "image": [
-                "file://dak24t47txbgf7lt"
+                "file://bmewwqf4oqz4uh2r"
             ],
             "src": "",
             "alt": "앞 서스펜션",

@@ -1,0 +1,5 @@
+Uuid: tcml81or3t851y3d
+
+----
+
+Template: blocks/image
